@@ -35,13 +35,3 @@ This leads to:
 .
 ├── AGENTS.md # Main guideline file (model-agnostic)
 ├── README.md # This usage guide
-
----
-
-## ⚡ Quick Start
-
-### Option 1: Clone Directly
-
-```bash
-wget https://github.com/quangapit/AGENTS-All-MODEL/AGENTS.md
-```
