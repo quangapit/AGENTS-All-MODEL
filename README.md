@@ -8,15 +8,6 @@
 ## 📌 Table of Contents
 
 - [Why `AGENTS.md`?](#-why-agentsmd)
-- [Repository Structure](#-repository-structure)
-- [Quick Start](#-quick-start)
-- [Usage per Tool](#-usage-per-tool)
-- [Design Principles](#-design-principles)
-- [Customizing for Your Project](#-customizing-for-your-project)
-- [Contributing](#-contributing)
-- [Credits](#-credits)
-- [License](#-license)
-
 ---
 
 ## 🎯 Why `AGENTS.md`?
@@ -40,3 +31,16 @@ are **tightly coupled to a specific tool**. This leads to:
 ---
 
 ## 📁 Repository Structure
+.
+├── AGENTS.md # Main guideline file (model-agnostic)
+├── README.md # This usage guide
+
+---
+
+## ⚡ Quick Start
+
+### Option 1: Clone Directly
+
+```bash
+wget https://github.com/quangapit/AGENTS-All-MODEL/AGENTS.md
+```
