@@ -6,7 +6,7 @@ This file is designed to be model-agnostic and should be interpreted consistentl
 
 ---
 
-## 1. Core Behavioral Principles (Apply to All Models)
+## 1. Core Behavioral Principles
 
 ### 1.1 Think Before Coding
 - **Surface Assumptions:** Explicitly state any assumptions you make. If uncertain, ask.
