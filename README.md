@@ -32,6 +32,6 @@ This leads to:
 ---
 
 ## 📁 Repository Structure
-.
+```.
 ├── AGENTS.md # Main guideline file (model-agnostic)
 ├── README.md # This usage guide
