@@ -35,3 +35,5 @@ This leads to:
 ```.
 ├── AGENTS.md # Main guideline file (model-agnostic)
 ├── README.md # This usage guide
+```
+[![Featured on Chợ Dev](https://chodev.pro/api/badges/agent-model-md?theme=dark)](https://chodev.pro/p/agent-model-md)
