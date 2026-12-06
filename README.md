@@ -25,3 +25,4 @@ Bộ quy tắc giúp AI agent làm việc **an toàn, trung thực, có kiểm c
 2. (Tùy chọn) Thêm `AGENTS.md` trong thư mục con để ghi đè quy tắc cho phạm vi đó.
 3. Với nhiệm vụ nhiều phiên, agent sẽ tạo/cập nhật `PROJECT_STATE.md` (dưới 40 dòng) và ghi quyết định vào `DECISIONS.md`.
 4. Con người chỉ cần can thiệp phê duyệt ở các hành động thuộc mục 7.
+[![Featured on Chợ Dev](https://chodev.pro/api/badges/agent-model-md?theme=light)](https://chodev.pro/p/agent-model-md?utm_source=chodev_badge&utm_medium=readme&utm_campaign=featured_on_chodev&ref=badge-agent-model-md)
